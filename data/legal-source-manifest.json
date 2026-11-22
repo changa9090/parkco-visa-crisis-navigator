@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-18T08:29:43+10:00",
+  "generated_at": "2026-11-23T07:55:23+10:00",
   "sources": [
     {
       "id": "migration_act_s48",
@@ -14,7 +14,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -30,7 +30,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 3581175,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "2fbcc5ba6182a19b"
     },
     {
@@ -46,7 +46,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 310905,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "9719cc7ff9d112be"
     },
     {
@@ -62,7 +62,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -78,7 +78,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 480670,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "10e6cb6f6f0ad4eb"
     },
     {
@@ -94,7 +94,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -110,7 +110,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 3581175,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "2fbcc5ba6182a19b"
     },
     {
@@ -126,7 +126,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 3581175,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "2fbcc5ba6182a19b"
     },
     {
@@ -141,8 +141,8 @@
       "tracks": "Compelling and compassionate circumstances developed since visa grant, beyond applicant's control, resulting in major change (note: marriage/pregnancy alone usually insufficient unless complicated)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1314130,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "bytes": 1313894,
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "8dc8529bd7f67689"
     },
     {
@@ -158,7 +158,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 127524,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "51d6e3a443a28164"
     },
     {
@@ -173,8 +173,8 @@
       "tracks": "Lawful status restoration, Schedule 3 waiver requirements for onshore Partner 820 applicants without a substantive visa",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1302439,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "bytes": 1302203,
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "bd2c9a82452f84d0"
     },
     {
@@ -190,7 +190,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 84913,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "7e9d65fb8bb23d5c"
     },
     {
@@ -206,8 +206,8 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 107428,
-      "last_checked": "2026-11-18T08:29:43+10:00",
-      "sha256_prefix": "15a78df6c48f225e"
+      "last_checked": "2026-11-23T07:55:23+10:00",
+      "sha256_prefix": "4d06c578ff0937d2"
     },
     {
       "id": "art_caseload_subclass_outcomes",
@@ -222,7 +222,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 974695,
-      "last_checked": "2026-11-18T08:29:43+10:00",
+      "last_checked": "2026-11-23T07:55:23+10:00",
       "sha256_prefix": "fe57c01188167f6b"
     }
   ]
