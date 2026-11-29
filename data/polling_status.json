@@ -4,7 +4,7 @@
   "title_en": "Australia Visa Refusal · Cancellation · Section 48 Bar · PIC 4020 & ART Deadline/Outcomes Navigator",
   "official_contact": "https://parklawyers.com.au/links/?lang=ko",
   "official_email": "enquiry@parkcolawyers.com",
-  "last_polled_iso": "2026-11-23T07:55:23+10:00",
+  "last_polled_iso": "2026-11-30T07:55:57+10:00",
   "as_at_date": "November 2026 (FY2026–27 ART Fees $3,727 · Protection Upfront Fee $1,863.50 [F2026L01448] · Direction No. 123 Current)",
   "total_sources": 14,
   "verified_ok_count": 14,
@@ -41,7 +41,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -56,9 +56,9 @@
       "tracks": "Partner (820/801), Skilled Nominated/Regional (190, 491, 494), Medical (602), Protection (866), Child (802), Bridging (A-R)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 3581175,
-      "last_checked": "2026-11-23T07:55:23+10:00",
-      "sha256_prefix": "2fbcc5ba6182a19b"
+      "bytes": 3582494,
+      "last_checked": "2026-11-30T07:55:57+10:00",
+      "sha256_prefix": "f0415ca343d81374"
     },
     {
       "id": "migration_regs_4_10_art",
@@ -73,7 +73,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 310905,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "9719cc7ff9d112be"
     },
     {
@@ -89,7 +89,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -105,7 +105,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 480670,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "10e6cb6f6f0ad4eb"
     },
     {
@@ -121,7 +121,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -136,9 +136,9 @@
       "tracks": "PIC 4020(1)/(2) 3-yr bar (Waiver available under 4020(4) for compassionate/compelling interests of AU citizen/PR) vs PIC 4020(2A)/(2B) 10-yr identity bar (NO waiver)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 3581175,
-      "last_checked": "2026-11-23T07:55:23+10:00",
-      "sha256_prefix": "2fbcc5ba6182a19b"
+      "bytes": 3582494,
+      "last_checked": "2026-11-30T07:55:57+10:00",
+      "sha256_prefix": "f0415ca343d81374"
     },
     {
       "id": "sch4_pic_4013_4014",
@@ -152,9 +152,9 @@
       "tracks": "3-year exclusion from temporary visas if departing unlawful (>28 days after expiry) or on BVC/BVD/BVE; affects temporary visas (not permanent PR visas unless specified)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 3581175,
-      "last_checked": "2026-11-23T07:55:23+10:00",
-      "sha256_prefix": "2fbcc5ba6182a19b"
+      "bytes": 3582494,
+      "last_checked": "2026-11-30T07:55:57+10:00",
+      "sha256_prefix": "f0415ca343d81374"
     },
     {
       "id": "condition_8503_waiver",
@@ -168,8 +168,8 @@
       "tracks": "Compelling and compassionate circumstances developed since visa grant, beyond applicant's control, resulting in major change (note: marriage/pregnancy alone usually insufficient unless complicated)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1313894,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "bytes": 1321323,
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "8dc8529bd7f67689"
     },
     {
@@ -185,7 +185,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 127524,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "51d6e3a443a28164"
     },
     {
@@ -200,8 +200,8 @@
       "tracks": "Lawful status restoration, Schedule 3 waiver requirements for onshore Partner 820 applicants without a substantive visa",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1302203,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "bytes": 1309625,
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "bd2c9a82452f84d0"
     },
     {
@@ -217,7 +217,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 84913,
-      "last_checked": "2026-11-23T07:55:23+10:00",
+      "last_checked": "2026-11-30T07:55:57+10:00",
       "sha256_prefix": "7e9d65fb8bb23d5c"
     },
     {
@@ -232,9 +232,9 @@
       "tracks": "Partner 3y2m/3y11m · Nomination 1y6m/2y4m · Temp Work 1y6m/2y10m · Student Refusal 1y5m/2y2m · Bridging 11d/1y1m · Protection 2y1m/4y11m",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 107428,
-      "last_checked": "2026-11-23T07:55:23+10:00",
-      "sha256_prefix": "4d06c578ff0937d2"
+      "bytes": 107422,
+      "last_checked": "2026-11-30T07:55:57+10:00",
+      "sha256_prefix": "d35703b3eadc08fd"
     },
     {
       "id": "art_caseload_subclass_outcomes",
@@ -248,9 +248,9 @@
       "tracks": "On-hand 83,847 (Study 64.38%) · Working/Skilled 86.70% Employer Nomination refusals (3,078) · Restricted Set Aside: 485 93.30%, 820 85.16%, 482 83.33%, 500 81.30%, Citizenship 58.82%",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 974695,
-      "last_checked": "2026-11-23T07:55:23+10:00",
-      "sha256_prefix": "fe57c01188167f6b"
+      "bytes": 598104,
+      "last_checked": "2026-11-30T07:55:57+10:00",
+      "sha256_prefix": "c094b619d636d4b8"
     }
   ]
 }

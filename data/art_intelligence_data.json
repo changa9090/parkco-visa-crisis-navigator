@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-23T07:55:23+10:00",
+  "generated_at": "2026-11-30T07:55:57+10:00",
   "processing_times": {
     "status": "verified_ok",
     "http_status": 200,
-    "bytes": 107428,
-    "sha256": "4d06c578ff0937d26b977459916e6096d6b5ebd7b462135dde4dae3edaf63e8e",
-    "sha256_prefix": "4d06c578ff0937d2",
+    "bytes": 107422,
+    "sha256": "d35703b3eadc08fd97b05ecc9d6844493bca51c837260c0b138535d402b78958",
+    "sha256_prefix": "d35703b3eadc08fd",
     "method": "art-processing-html-live",
     "url": "https://www.art.gov.au/about-us/accountability-and-reporting/processing-times",
-    "period_start_label": "1 April 2026",
-    "period_end_label": "30 September 2026",
-    "period_iso": "2026-04-01 to 2026-09-30",
+    "period_start_label": "1 May 2026",
+    "period_end_label": "31 October 2026",
+    "period_iso": "2026-05-01 to 2026-10-31",
     "exclusion_note_ko": "인성(s 501 · 84일 법정심결) 및 시민권 재심 사건과 관할권 없음(No jurisdiction) 각하 건은 위 표에서 제외됨",
     "exclusion_note_en": "Excludes character & citizenship decisions and applications finalised as no jurisdiction",
     "category_count": 13,
@@ -18,16 +18,16 @@
       {
         "category_en": "Bridging",
         "category_ko": "브리징 비자 (Bridging · 구금 등 우선심리 포함)",
-        "p50_en": "11 days",
-        "p50_ko": "11일",
-        "p95_en": "1 year and 2 months",
-        "p95_ko": "1년 2개월"
+        "p50_en": "10 days",
+        "p50_ko": "10일",
+        "p95_en": "1 year and 1 month",
+        "p95_ko": "1년 1개월"
       },
       {
         "category_en": "Family",
         "category_ko": "가족초청 비자 (Family · 부모·기타가족 등)",
-        "p50_en": "1 year and 8 months",
-        "p50_ko": "1년 8개월",
+        "p50_en": "2 years",
+        "p50_ko": "2년",
         "p95_en": "3 years",
         "p95_ko": "3년"
       },
@@ -36,8 +36,8 @@
         "category_ko": "고용주 스폰서십 · 노미네이션 거절 (Nomination/Sponsor Approval)",
         "p50_en": "1 year and 6 months",
         "p50_ko": "1년 6개월",
-        "p95_en": "2 years and 4 months",
-        "p95_ko": "2년 4개월"
+        "p95_en": "2 years and 3 months",
+        "p95_ko": "2년 3개월"
       },
       {
         "category_en": "Partner",
@@ -58,8 +58,8 @@
       {
         "category_en": "Skill linked",
         "category_ko": "기술이민 연계 비자 (Skill Linked · 189 · 190 · 491 · 485 등)",
-        "p50_en": "9 months",
-        "p50_ko": "9개월",
+        "p50_en": "10 months",
+        "p50_ko": "10개월",
         "p95_en": "3 years",
         "p95_ko": "3년"
       },
@@ -76,32 +76,32 @@
         "category_ko": "학생비자 거절 (Student Refusal · Subclass 500)",
         "p50_en": "1 year and 5 months",
         "p50_ko": "1년 5개월",
-        "p95_en": "2 years and 2 months",
-        "p95_ko": "2년 2개월"
+        "p95_en": "2 years and 3 months",
+        "p95_ko": "2년 3개월"
       },
       {
         "category_en": "Temporary work",
         "category_ko": "임시 취업비자 거절 (Temporary Work · SID 482 등)",
         "p50_en": "1 year and 6 months",
         "p50_ko": "1년 6개월",
-        "p95_en": "2 years and 10 months",
-        "p95_ko": "2년 10개월"
+        "p95_en": "2 years and 11 months",
+        "p95_ko": "2년 11개월"
       },
       {
         "category_en": "Visitor",
         "category_ko": "방문·관광비자 거절 (Visitor · Subclass 600 스폰서 재심)",
-        "p50_en": "1 year and 1 month",
-        "p50_ko": "1년 1개월",
+        "p50_en": "1 year and 3 months",
+        "p50_ko": "1년 3개월",
         "p95_en": "2 years and 4 months",
         "p95_ko": "2년 4개월"
       },
       {
         "category_en": "Other",
         "category_ko": "기타 이민 사건 (Other Migration)",
-        "p50_en": "1 year and 1 month",
-        "p50_ko": "1년 1개월",
-        "p95_en": "1 year and 8 months",
-        "p95_ko": "1년 8개월"
+        "p50_en": "1 year",
+        "p50_ko": "1년",
+        "p95_en": "1 year and 7 months",
+        "p95_ko": "1년 7개월"
       },
       {
         "category_en": "All migration case categories",
@@ -114,20 +114,20 @@
       {
         "category_en": "Protection (Refugee)",
         "category_ko": "보호·난민비자 (Protection Subclass 866 등)",
-        "p50_en": "2 years",
-        "p50_ko": "2년",
-        "p95_en": "4 years and 9 months",
-        "p95_ko": "4년 9개월"
+        "p50_en": "1 year and 11 months",
+        "p50_ko": "1년 11개월",
+        "p95_en": "4 years and 6 months",
+        "p95_ko": "4년 6개월"
       }
     ]
   },
   "caseload_outcomes": {
     "status": "verified_ok",
     "http_status": 200,
-    "bytes": 974695,
-    "sha256": "fe57c01188167f6b483a406502dcf1744bf676391240347d1fdc45c8a30ddecb",
-    "sha256_prefix": "fe57c01188167f6b",
-    "whole_sha256_prefix": "8eaf6efadc22797e",
+    "bytes": 598104,
+    "sha256": "c094b619d636d4b8e3d8197ba04f8f992d22ea5bb98aa5ba9205a121fd00c341",
+    "sha256_prefix": "c094b619d636d4b8",
+    "whole_sha256_prefix": "5d8b5b580a975c19",
     "method": "art-caseload-pdf-live",
     "landing_url": "https://www.art.gov.au/help-and-resources/statistics",
     "migration_pdf_url": "https://www.art.gov.au/sites/default/files/2026-08/Migration-Detailed-Caseload-Statistics-2026-27.pdf",
