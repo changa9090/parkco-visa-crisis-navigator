@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:55:57+10:00",
+  "generated_at": "2026-12-07T07:55:09+10:00",
   "sources": [
     {
       "id": "migration_act_s48",
@@ -14,7 +14,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -30,7 +30,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 3582494,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "f0415ca343d81374"
     },
     {
@@ -45,9 +45,9 @@
       "tracks": "s 347(3)(b) 28 calendar days (non-detained onshore refusal, s 116 cancellation, offshore sponsor review, protection refusal); s 347(3)(a) 14 calendar days (in immigration detention on day notified); s 347(5) excludes ART Act s 19 extension",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 310905,
-      "last_checked": "2026-11-30T07:55:57+10:00",
-      "sha256_prefix": "9719cc7ff9d112be"
+      "bytes": 310918,
+      "last_checked": "2026-12-07T07:55:09+10:00",
+      "sha256_prefix": "27f09f8fdb2b8b0c"
     },
     {
       "id": "migration_act_s501_500",
@@ -62,7 +62,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -78,7 +78,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 480670,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "10e6cb6f6f0ad4eb"
     },
     {
@@ -94,7 +94,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 1747244,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "22cc03a0b0a72db0"
     },
     {
@@ -110,7 +110,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 3582494,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "f0415ca343d81374"
     },
     {
@@ -126,7 +126,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 3582494,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "f0415ca343d81374"
     },
     {
@@ -141,8 +141,8 @@
       "tracks": "Compelling and compassionate circumstances developed since visa grant, beyond applicant's control, resulting in major change (note: marriage/pregnancy alone usually insufficient unless complicated)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1321323,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "bytes": 1319855,
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "8dc8529bd7f67689"
     },
     {
@@ -157,9 +157,9 @@
       "tracks": "FY2026–27 Migration Review Fee $3,727 indexed 1 Jul under reg 4.13A (discretionary 50% hardship reduction reg 4.13(4) & 50% refund $1,863.50) · Protection Visa review lodged on/after 1 Nov 2026: mandatory $1,863.50 upfront fee (F2026L01448, reg 4.31B(1), Sch 13 cl 16501; exempt ONLY if in immigration detention reg 4.31B(2)(a) or combined paid application reg 4.31A / 4.31B(2)(b); NO financial hardship waiver; 100% refund on favourable outcome reg 4.31B(3)) · Character s 501 $1,195",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 127524,
-      "last_checked": "2026-11-30T07:55:57+10:00",
-      "sha256_prefix": "51d6e3a443a28164"
+      "bytes": 128023,
+      "last_checked": "2026-12-07T07:55:09+10:00",
+      "sha256_prefix": "9e112ec65e6fee39"
     },
     {
       "id": "dha_bve_unlawful_status",
@@ -173,8 +173,8 @@
       "tracks": "Lawful status restoration, Schedule 3 waiver requirements for onshore Partner 820 applicants without a substantive visa",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1309625,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "bytes": 1308155,
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "bd2c9a82452f84d0"
     },
     {
@@ -190,7 +190,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 84913,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "7e9d65fb8bb23d5c"
     },
     {
@@ -205,9 +205,9 @@
       "tracks": "Partner 3y2m/3y11m · Nomination 1y6m/2y4m · Temp Work 1y6m/2y10m · Student Refusal 1y5m/2y2m · Bridging 11d/1y1m · Protection 2y1m/4y11m",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 107422,
-      "last_checked": "2026-11-30T07:55:57+10:00",
-      "sha256_prefix": "d35703b3eadc08fd"
+      "bytes": 107435,
+      "last_checked": "2026-12-07T07:55:09+10:00",
+      "sha256_prefix": "abc2d6d54d4e6167"
     },
     {
       "id": "art_caseload_subclass_outcomes",
@@ -222,7 +222,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 598104,
-      "last_checked": "2026-11-30T07:55:57+10:00",
+      "last_checked": "2026-12-07T07:55:09+10:00",
       "sha256_prefix": "c094b619d636d4b8"
     }
   ]
