@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:55:09+10:00",
+  "generated_at": "2026-12-21T07:55:42+10:00",
   "sources": [
     {
       "id": "migration_act_s48",
@@ -13,9 +13,9 @@
       "tracks": "s 48(1) onshore bar triggered when holding no substantive visa after onshore refusal or cancellation",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1747244,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "22cc03a0b0a72db0"
+      "bytes": 1752664,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "bab8f7f582115393"
     },
     {
       "id": "migration_regs_2_12",
@@ -29,9 +29,9 @@
       "tracks": "Partner (820/801), Skilled Nominated/Regional (190, 491, 494), Medical (602), Protection (866), Child (802), Bridging (A-R)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 3582494,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "f0415ca343d81374"
+      "bytes": 3596306,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "36c17c7c7d5be59c"
     },
     {
       "id": "migration_regs_4_10_art",
@@ -45,9 +45,9 @@
       "tracks": "s 347(3)(b) 28 calendar days (non-detained onshore refusal, s 116 cancellation, offshore sponsor review, protection refusal); s 347(3)(a) 14 calendar days (in immigration detention on day notified); s 347(5) excludes ART Act s 19 extension",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 310918,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "27f09f8fdb2b8b0c"
+      "bytes": 311176,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "faf2172fc0610680"
     },
     {
       "id": "migration_act_s501_500",
@@ -61,9 +61,9 @@
       "tracks": "s 501(3A) Mandatory Cancellation revocation request: 28 days (no extension); s 500(6B) ART onshore character review: 9 calendar days (84-day decision rule)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1747244,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "22cc03a0b0a72db0"
+      "bytes": 1752664,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "bab8f7f582115393"
     },
     {
       "id": "ministerial_direction_123",
@@ -78,7 +78,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 480670,
-      "last_checked": "2026-12-07T07:55:09+10:00",
+      "last_checked": "2026-12-21T07:55:42+10:00",
       "sha256_prefix": "10e6cb6f6f0ad4eb"
     },
     {
@@ -93,9 +93,9 @@
       "tracks": "Condition breach (8107/8607/8202), change of circumstances, risk to health/safety/good order; onshore NOICC 5 working days (reg 2.44(2)(a)), offshore reg 2.44(2)(b), discretionary +5 working days before expiry (s 121(4) / reg 2.44(3))",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1747244,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "22cc03a0b0a72db0"
+      "bytes": 1752664,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "bab8f7f582115393"
     },
     {
       "id": "sch4_pic_4020",
@@ -109,9 +109,9 @@
       "tracks": "PIC 4020(1)/(2) 3-yr bar (Waiver available under 4020(4) for compassionate/compelling interests of AU citizen/PR) vs PIC 4020(2A)/(2B) 10-yr identity bar (NO waiver)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 3582494,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "f0415ca343d81374"
+      "bytes": 3596306,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "36c17c7c7d5be59c"
     },
     {
       "id": "sch4_pic_4013_4014",
@@ -125,9 +125,9 @@
       "tracks": "3-year exclusion from temporary visas if departing unlawful (>28 days after expiry) or on BVC/BVD/BVE; affects temporary visas (not permanent PR visas unless specified)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 3582494,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "f0415ca343d81374"
+      "bytes": 3596306,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "36c17c7c7d5be59c"
     },
     {
       "id": "condition_8503_waiver",
@@ -141,8 +141,8 @@
       "tracks": "Compelling and compassionate circumstances developed since visa grant, beyond applicant's control, resulting in major change (note: marriage/pregnancy alone usually insufficient unless complicated)",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1319855,
-      "last_checked": "2026-12-07T07:55:09+10:00",
+      "bytes": 1331516,
+      "last_checked": "2026-12-21T07:55:42+10:00",
       "sha256_prefix": "8dc8529bd7f67689"
     },
     {
@@ -157,9 +157,9 @@
       "tracks": "FY2026–27 Migration Review Fee $3,727 indexed 1 Jul under reg 4.13A (discretionary 50% hardship reduction reg 4.13(4) & 50% refund $1,863.50) · Protection Visa review lodged on/after 1 Nov 2026: mandatory $1,863.50 upfront fee (F2026L01448, reg 4.31B(1), Sch 13 cl 16501; exempt ONLY if in immigration detention reg 4.31B(2)(a) or combined paid application reg 4.31A / 4.31B(2)(b); NO financial hardship waiver; 100% refund on favourable outcome reg 4.31B(3)) · Character s 501 $1,195",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 128023,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "9e112ec65e6fee39"
+      "bytes": 128281,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "c07023c449807796"
     },
     {
       "id": "dha_bve_unlawful_status",
@@ -173,8 +173,8 @@
       "tracks": "Lawful status restoration, Schedule 3 waiver requirements for onshore Partner 820 applicants without a substantive visa",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 1308155,
-      "last_checked": "2026-12-07T07:55:09+10:00",
+      "bytes": 1319823,
+      "last_checked": "2026-12-21T07:55:42+10:00",
       "sha256_prefix": "bd2c9a82452f84d0"
     },
     {
@@ -189,9 +189,9 @@
       "tracks": "35-day statutory deadline from date of ART decision to file judicial review application for jurisdictional error",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 84913,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "7e9d65fb8bb23d5c"
+      "bytes": 84914,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "8aaff1a528944a7e"
     },
     {
       "id": "art_processing_times_12cat",
@@ -205,9 +205,9 @@
       "tracks": "Partner 3y2m/3y11m · Nomination 1y6m/2y4m · Temp Work 1y6m/2y10m · Student Refusal 1y5m/2y2m · Bridging 11d/1y1m · Protection 2y1m/4y11m",
       "status": "verified_ok",
       "http_status": 200,
-      "bytes": 107435,
-      "last_checked": "2026-12-07T07:55:09+10:00",
-      "sha256_prefix": "abc2d6d54d4e6167"
+      "bytes": 107693,
+      "last_checked": "2026-12-21T07:55:42+10:00",
+      "sha256_prefix": "e643595e9e7e14bc"
     },
     {
       "id": "art_caseload_subclass_outcomes",
@@ -222,7 +222,7 @@
       "status": "verified_ok",
       "http_status": 200,
       "bytes": 598104,
-      "last_checked": "2026-12-07T07:55:09+10:00",
+      "last_checked": "2026-12-21T07:55:42+10:00",
       "sha256_prefix": "c094b619d636d4b8"
     }
   ]

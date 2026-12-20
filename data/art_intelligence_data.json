@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T07:55:09+10:00",
+  "generated_at": "2026-12-21T07:55:42+10:00",
   "processing_times": {
     "status": "verified_ok",
     "http_status": 200,
-    "bytes": 107435,
-    "sha256": "abc2d6d54d4e6167d3fb652a6e3ae968d43c90ee3efcb26647d9ce5f87df51fc",
-    "sha256_prefix": "abc2d6d54d4e6167",
+    "bytes": 107693,
+    "sha256": "e643595e9e7e14bc45890f31231931b62f3fbb2994dd763551ee0348ef898dbf",
+    "sha256_prefix": "e643595e9e7e14bc",
     "method": "art-processing-html-live",
     "url": "https://www.art.gov.au/about-us/accountability-and-reporting/processing-times",
     "period_start_label": "1 May 2026",
